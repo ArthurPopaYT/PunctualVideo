@@ -25,24 +25,34 @@ export const SCAN_FN = /* glsl */ `
   }
 `;
 
-/** Exponential distance fog + soft super-ellipse fade where the baked map ends. */
+/** Exponential distance fog + soft organic perimeter mist where the city meets the horizon. */
 export const FOG_FN = /* glsl */ `
   float mapEdge(vec2 xz) {
-    vec2 q = abs(xz - uMap.xy) / uMap.zw;
-    return smoothstep(0.74, 1.0, pow(pow(q.x, 4.0) + pow(q.y, 4.0), 0.25));
+    vec2 q = (xz - uMap.xy) / uMap.zw;
+    vec2 aq = abs(q);
+    float ang = atan(q.y, q.x);
+    float wobble = 0.045 * sin(ang * 3.0 + 0.7) + 0.028 * cos(ang * 5.0 - 1.1);
+    float r = mix(length(q), pow(pow(aq.x, 4.0) + pow(aq.y, 4.0), 0.25), 0.35) + wobble;
+    return pow(smoothstep(0.46, 0.93, r), 1.2);
   }
   float haze(vec3 wp) {
     float d = length(cameraPosition - wp);
     float f = 1.0 - exp(-pow(d * uFogDensity, 2.0));
     return clamp(max(f, mapEdge(wp.xz)), 0.0, 1.0);
   }
-  // distance fog + a low golden-obsidian layer that pools near the ground toward the horizon
+  // distance fog + rolling twilight-gold perimeter mist that dissolves the outer city softly
   vec3 applyFog(vec3 col, vec3 wp) {
+    float e = mapEdge(wp.xz);
     float h = haze(wp);
     float d = length(cameraPosition - wp);
-    float low = (1.0 - exp(-d * 0.0055)) * exp(-max(wp.y, 0.0) * 0.5) * (1.0 - mapEdge(wp.xz));
-    vec3 fc = uFogColor + vec3(0.085, 0.056, 0.024) * low;
-    return mix(col, fc, clamp(h + low * 0.3 * (1.0 - h), 0.0, 1.0));
+    float heightFade = exp(-max(wp.y, 0.0) * 0.42);
+    float low = (1.0 - exp(-d * 0.006)) * heightFade;
+    // luminous cool-slate + warm-amber mist bank peaking along the city perimeter before melting into obsidian
+    float bank = smoothstep(0.08, 0.62, e) * (1.0 - smoothstep(0.76, 1.0, e)) * heightFade;
+    vec3 mistTint = vec3(0.034, 0.042, 0.064) * bank * 1.15
+                  + vec3(0.125, 0.078, 0.032) * (low * (1.0 - e * 0.65) + bank * 0.85);
+    vec3 fc = uFogColor + mistTint;
+    return mix(col, fc, clamp(h + (low * 0.28 + bank * 0.35) * (1.0 - h), 0.0, 1.0));
   }
   vec3 toLinear(vec3 c) { return pow(max(c, vec3(0.0)), vec3(2.2)); }
 `;

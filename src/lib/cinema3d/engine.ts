@@ -75,7 +75,7 @@ export function createCinemaEngine(canvas: HTMLCanvasElement, isMobile: boolean)
   const uniforms: Record<string, THREE.IUniform> = {
     uTime: { value: 0 },
     uScanCenter: { value: new THREE.Vector2(PALAT.x, PALAT.z) },
-    uMap: { value: new THREE.Vector4(MAP.x, MAP.z, MAP.hx + 20, MAP.hz + 20) },
+    uMap: { value: new THREE.Vector4(MAP.x, MAP.z, MAP.hx, MAP.hz) },
     uFogColor: { value: new THREE.Color(OBSIDIAN) },
     uFogDensity: { value: 0.0028 },
   };

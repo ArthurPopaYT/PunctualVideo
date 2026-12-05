@@ -21,8 +21,8 @@ const fragment = /* glsl */ `
   vec3 toLinear(vec3 c) { return pow(max(c, vec3(0.0)), vec3(2.2)); }
   void main() {
     float e = normalize(vDir).y;                       // sine of elevation
-    float band = exp(-e * e * 60.0);                   // wide soft horizon glow
-    float core = exp(-e * e * 900.0);                  // thin brighter line
+    float band = exp(-e * e * 38.0);                   // wide soft horizon glow
+    float core = exp(-e * e * 650.0);                  // thin brighter line
     // warmest toward the north-west (behind the city as seen from the lens)
     float az = 0.55 + 0.45 * dot(normalize(vDir.xz + 1e-5), normalize(vec2(-0.7, -0.7)));
     vec3 col = uFogColor + GOLD * (band * 0.16 + core * 0.18) * az;
