@@ -1,0 +1,76 @@
+/* ---- Services stage ---- */
+.stage-glow {
+  pointer-events: none;
+  position: absolute;
+  inset: -8%;
+  background: radial-gradient(closest-side, rgba(245, 166, 35, 0.2), transparent 75%);
+  filter: blur(36px);
+}
+.stage-img {
+  transition:
+    opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 1.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ---- Numbers band ---- */
+.num-plus {
+  color: #f5a623;
+  text-shadow:
+    0 0 12px rgba(245, 166, 35, 0.55),
+    0 0 32px rgba(245, 166, 35, 0.25);
+}
+.band-glow {
+  pointer-events: none;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(1100px, 100vw);
+  height: 300px;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(closest-side, rgba(245, 166, 35, 0.12), transparent);
+  filter: blur(30px);
+}
+
+/* ---- Footer wordmark ---- */
+.wm-text {
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.wm-punctual {
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.15) 55%, transparent);
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.22);
+}
+.wm-video {
+  background-image: linear-gradient(180deg, rgba(251, 191, 36, 0.55), rgba(245, 158, 11, 0.2) 55%, transparent);
+  -webkit-text-stroke: 1px rgba(245, 166, 35, 0.4);
+}
+/* Brighter copy, revealed only inside a cursor-following radial mask */
+.wm-light {
+  -webkit-mask-image: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), #000, transparent 70%);
+  mask-image: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), #000, transparent 70%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.wm-host:hover .wm-light {
+  opacity: 1;
+}
+.wm-light .wm-punctual {
+  background-image: linear-gradient(180deg, #ffffff, rgba(255, 255, 255, 0.55));
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.9);
+}
+.wm-light .wm-video {
+  background-image: linear-gradient(180deg, #ffe08a, #f59e0b);
+  -webkit-text-stroke: 1px rgba(255, 209, 102, 0.95);
+}
+.wm-horizon {
+  pointer-events: none;
+  position: absolute;
+  left: 50%;
+  bottom: -40%;
+  width: 120%;
+  height: 90%;
+  transform: translateX(-50%);
+  background: radial-gradient(50% 60% at 50% 100%, rgba(245, 166, 35, 0.28), rgba(245, 166, 35, 0.06) 55%, transparent 80%);
+  filter: blur(20px);
+}

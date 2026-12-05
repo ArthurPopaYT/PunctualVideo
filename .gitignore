@@ -1,0 +1,9 @@
+node_modules
+dist
+legacy
+scripts/_frames
+scripts/__pycache__
+*.mp4
+.DS_Store
+*.local
+scripts/.cache
