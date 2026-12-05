@@ -40,3 +40,18 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Notify IndexNow (Bing / ChatGPT Search)
+        continue-on-error: true
+        run: |
+          curl -sS -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d '{
+              "host": "punctual.video",
+              "key": "a7f3c91d4b8e2056d1f48a9c3e7b6201",
+              "keyLocation": "https://punctual.video/a7f3c91d4b8e2056d1f48a9c3e7b6201.txt",
+              "urlList": [
+                "https://punctual.video/",
+                "https://punctual.video/llms.txt",
+                "https://punctual.video/llms-full.txt"
+              ]
+            }'

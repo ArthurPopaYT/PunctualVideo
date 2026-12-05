@@ -8,6 +8,7 @@
       name="description"
       content="Filmări aeriene cu drona 4K, producție video, spoturi comerciale și fotografie de eveniment în Arad și Vestul Țării: Timișoara, Oradea, Deva, Cluj, Alba, Sibiu."
     />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="theme-color" content="#050506" />
     <meta name="color-scheme" content="dark" />
 
@@ -43,28 +44,274 @@
     <link rel="icon" type="image/png" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="canonical" href="https://punctual.video/" />
+    <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://punctual.video/llms.txt" />
 
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        "name": "PunctualVideo",
-        "legalName": "S.C. Mezidin Logistics S.R.L.",
-        "description": "Filmări aeriene cu drona în 4K, producție video, spoturi comerciale și fotografie de eveniment în Arad și Vestul Țării.",
-        "url": "https://punctual.video/",
-        "image": "https://punctual.video/og-cover.jpg",
-        "logo": "https://punctual.video/apple-touch-icon.png",
-        "telephone": "+40740013808",
-        "email": "mezidinlogistics@yahoo.com",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Arad",
-          "addressRegion": "Arad",
-          "addressCountry": "RO"
-        },
-        "areaServed": ["Arad", "Timișoara", "Oradea", "Cluj-Napoca", "Deva", "Alba Iulia", "Sibiu"],
-        "knowsAbout": ["Filmări aeriene cu drona", "Producție video", "Spoturi comerciale", "Fotografie de eveniment", "Montaj video"],
-        "sameAs": ["https://instagram.com/arthur_popa"]
+        "@graph": [
+          {
+            "@type": ["LocalBusiness", "ProfessionalService"],
+            "@id": "https://punctual.video/#organization",
+            "name": "PunctualVideo",
+            "alternateName": "Punctual Video",
+            "legalName": "S.C. Mezidin Logistics S.R.L.",
+            "description": "Filmări aeriene cu drona în 4K, producție video comercială, monitorizare șantiere, delimitări video de terenuri și fotografie profesională în Arad, Vestul și Centrul României.",
+            "url": "https://punctual.video/",
+            "image": "https://punctual.video/og-cover.jpg",
+            "logo": "https://punctual.video/apple-touch-icon.png",
+            "telephone": "+40740013808",
+            "email": "mezidinlogistics@yahoo.com",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Arad",
+              "addressRegion": "Arad",
+              "addressCountry": "RO"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 46.1866,
+              "longitude": 21.3123
+            },
+            "areaServed": [
+              { "@type": "City", "name": "Arad" },
+              { "@type": "City", "name": "Timișoara" },
+              { "@type": "City", "name": "Oradea" },
+              { "@type": "City", "name": "Cluj-Napoca" },
+              { "@type": "City", "name": "Deva" },
+              { "@type": "City", "name": "Alba Iulia" },
+              { "@type": "City", "name": "Sibiu" },
+              { "@type": "Country", "name": "România" }
+            ],
+            "knowsAbout": [
+              "Filmări aeriene cu drona 4K",
+              "Monitorizare evoluție șantier",
+              "Delimitări video terenuri agricole și industriale",
+              "Producție video comercială",
+              "Filmare 360° 8K Insta360 X5",
+              "Fotografie de eveniment și arhitectură",
+              "Montaj video și colorizare"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+40740013808",
+              "contactType": "sales",
+              "availableLanguage": ["Romanian", "English"]
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Servicii de producție foto și video PunctualVideo",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Filmări Aeriene cu Drona 4K",
+                    "description": "Perspective aeriene curate cu DJI Mavic 3 pentru șantiere în evoluție, suprafețe mari de teren (inclusiv delimitări de 405 ha), hale industriale și proiecte imobiliare."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Producție Video & Spoturi Comerciale",
+                    "description": "Spoturi video pentru utilaje, companii și imobiliare, acoperire conferințe, gale și concerte live în formate 16:9 și 9:16."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Fotografie de Eveniment & Arhitectură",
+                    "description": "Fotografii aeriene și de la sol pentru evenimente corporate, artiști pe scenă, clădiri de patrimoniu și portrete."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Montaj, Colorizare & Grafică Cadastrală",
+                    "description": "Post-producție 4K completă, color grading, sincronizare audio și trasare limite de proprietate direct pe filmare."
+                  }
+                }
+              ]
+            },
+            "sameAs": ["https://instagram.com/arthur_popa"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://punctual.video/#website",
+            "url": "https://punctual.video/",
+            "name": "PunctualVideo",
+            "inLanguage": "ro-RO",
+            "publisher": { "@id": "https://punctual.video/#organization" }
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://punctual.video/#portfolio",
+            "name": "Portofoliu Video 4K PunctualVideo",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "VideoObject",
+                  "name": "Aradul din Dronă — Hyperlapse 4K",
+                  "description": "Panorame aeriene și secvențe hyperlapse de zi și de noapte realizate deasupra reperelor din Arad cu DJI Mavic 3.",
+                  "thumbnailUrl": "https://i.ytimg.com/vi/kxyix_-_4sA/maxresdefault.jpg",
+                  "embedUrl": "https://www.youtube-nocookie.com/embed/kxyix_-_4sA",
+                  "contentUrl": "https://www.youtube.com/watch?v=kxyix_-_4sA",
+                  "publisher": { "@id": "https://punctual.video/#organization" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "VideoObject",
+                  "name": "TEDx Mețianu Street Youth Arad",
+                  "description": "Secvențe oficiale cu drona și atmosferă din centrul orașului pentru conferința TEDx din Arad.",
+                  "thumbnailUrl": "https://i.ytimg.com/vi/J_aRqlP7hEI/maxresdefault.jpg",
+                  "embedUrl": "https://www.youtube-nocookie.com/embed/J_aRqlP7hEI",
+                  "contentUrl": "https://www.youtube.com/watch?v=J_aRqlP7hEI",
+                  "publisher": { "@id": "https://punctual.video/#organization" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "VideoObject",
+                  "name": "Excavator LiuGong — Spot Costa Utilaje",
+                  "description": "Spot video de prezentare industrială filmat pe teren pentru livrarea unui utilaj greu LiuGong.",
+                  "thumbnailUrl": "https://i.ytimg.com/vi/4diGipRG7Kg/maxresdefault.jpg",
+                  "embedUrl": "https://www.youtube-nocookie.com/embed/4diGipRG7Kg",
+                  "contentUrl": "https://www.youtube.com/watch?v=4diGipRG7Kg",
+                  "publisher": { "@id": "https://punctual.video/#organization" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "VideoObject",
+                  "name": "Delimitare Proprietate — Teren 405 ha",
+                  "description": "Filmare aeriană cu trasare grafică clară a limitelor pentru suprafețe agricole și industriale mari.",
+                  "thumbnailUrl": "https://i.ytimg.com/vi/SWFaAp_vD8I/maxresdefault.jpg",
+                  "embedUrl": "https://www.youtube-nocookie.com/embed/SWFaAp_vD8I",
+                  "contentUrl": "https://www.youtube.com/watch?v=SWFaAp_vD8I",
+                  "publisher": { "@id": "https://punctual.video/#organization" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "VideoObject",
+                  "name": "Colegiul Național „Moise Nicoară” Arad",
+                  "description": "Prezentare arhitecturală și instituțională filmată la sol și din aer în rezoluție 4K.",
+                  "thumbnailUrl": "https://i.ytimg.com/vi/Oxdr92Uu6F4/sddefault.jpg",
+                  "embedUrl": "https://www.youtube-nocookie.com/embed/Oxdr92Uu6F4",
+                  "contentUrl": "https://www.youtube.com/watch?v=Oxdr92Uu6F4",
+                  "publisher": { "@id": "https://punctual.video/#organization" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "VideoObject",
+                  "name": "Râpa Roșie — Documentar Aerian 4K",
+                  "description": "Explorare cinematografică din dronă a formațiunilor geologice de la Râpa Roșie, județul Alba.",
+                  "thumbnailUrl": "https://i.ytimg.com/vi/ml35Pa45cto/sddefault.jpg",
+                  "embedUrl": "https://www.youtube-nocookie.com/embed/ml35Pa45cto",
+                  "contentUrl": "https://www.youtube.com/watch?v=ml35Pa45cto",
+                  "publisher": { "@id": "https://punctual.video/#organization" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "item": {
+                  "@type": "VideoObject",
+                  "name": "Is Gen Z Actually Different?",
+                  "description": "Producție editorială cu montaj alert, captare audio clară și structură narativă modernă.",
+                  "thumbnailUrl": "https://i.ytimg.com/vi/OZZF1y2cla8/sddefault.jpg",
+                  "embedUrl": "https://www.youtube-nocookie.com/embed/OZZF1y2cla8",
+                  "contentUrl": "https://www.youtube.com/watch?v=OZZF1y2cla8",
+                  "publisher": { "@id": "https://punctual.video/#organization" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "item": {
+                  "@type": "VideoObject",
+                  "name": "Český Krumlov — Film de Călătorie",
+                  "description": "Poveste vizuală și cadre atmosferice din orașul medieval Český Krumlov.",
+                  "thumbnailUrl": "https://i.ytimg.com/vi/5paXTYE7TzA/sddefault.jpg",
+                  "embedUrl": "https://www.youtube-nocookie.com/embed/5paXTYE7TzA",
+                  "contentUrl": "https://www.youtube.com/watch?v=5paXTYE7TzA",
+                  "publisher": { "@id": "https://punctual.video/#organization" }
+                }
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://punctual.video/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Ce servicii de filmare și fotografie oferă PunctualVideo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "PunctualVideo oferă filmări aeriene cu drona în 4K, producție video și spoturi comerciale la sol, filmări 360° în 8K cu Insta360 X5, fotografie de eveniment și arhitectură, precum și montaj, colorizare și trasare grafică a limitelor de proprietate."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "În ce orașe și județe se deplasează PunctualVideo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Baza operațională este în Arad, cu acoperire directă în 7 județe: Arad, Timișoara (~45 min pe A1), Oradea (~1h 30m), Deva (~1h 30m pe A1), Alba Iulia (~2h), Sibiu (~2h 30m) și Cluj-Napoca (~2h 45m), plus deplasare oriunde în România pentru proiecte dedicate."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Realizați filmări cu drona pentru evoluția șantierelor și delimitări de terenuri?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Da. PunctualVideo realizează monitorizare periodică a progresului de șantier, hyperlapse-uri 4K și filmări aeriene pentru suprafețe mari de teren (inclusiv delimitări de 405 hectare) cu limitele proprietății trasate grafic pe video."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Ce echipament profesional folosește echipa PunctualVideo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Producțiile utilizează drona DJI Mavic 3 cu senzor Hasselblad 4/3 în 4K, camere mirrorless stabilizate pe gimbal DJI Ronin pe 3 axe, cameră 360° Insta360 X5 în 8K și GoPro Hero 10 Black (5.3K) pentru unghiuri de acțiune."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Oferiți contract și facturare pe firmă pentru companii?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Da. Toate proiectele sunt operate și facturate legal pe firmă prin S.C. Mezidin Logistics S.R.L., cu contract clar și termen ferm de predare stabilit din prima zi."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Cum pot cere o ofertă rapidă PunctualVideo?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Poți cere o ofertă direct pe WhatsApp la +40 740 013 808, telefonic la 0740 013 808, prin configuratorul de pe punctual.video/#contact sau pe email la mezidinlogistics@yahoo.com."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
 
