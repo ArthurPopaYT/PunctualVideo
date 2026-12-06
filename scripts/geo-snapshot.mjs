@@ -107,6 +107,15 @@ const SEMANTIC_SNAPSHOT = `
         <li><strong>Sibiu (Jud. Sibiu):</strong> ~2h 30m pe autostrada A1.</li>
         <li><strong>Cluj-Napoca (Jud. Cluj):</strong> ~2h 45m pentru proiecte dedicate.</li>
       </ul>
+      <h3>Pagini dedicate pe servicii și orașe</h3>
+      <ul>
+        <li><a href="/filmari-drona-arad/" style="color:#f5a623">Filmări cu Drona 4K în Arad</a></li>
+        <li><a href="/filmari-drona-timisoara/" style="color:#f5a623">Filmări cu Drona 4K în Timișoara și Timiș</a></li>
+        <li><a href="/filmari-drona-oradea/" style="color:#f5a623">Filmări cu Drona 4K în Oradea și Bihor</a></li>
+        <li><a href="/delimitare-terenuri-santiere/" style="color:#f5a623">Delimitări Terenuri și Monitorizare Șantiere cu Drona</a></li>
+        <li><a href="/productie-video-comerciala/" style="color:#f5a623">Producție Video Comercială, Spoturi și Filmări 360° 8K</a></li>
+        <li><a href="/foto-video-evenimente-arad/" style="color:#f5a623">Foto &amp; Video Evenimente, Conferințe și Concerte Live</a></li>
+      </ul>
     </section>
 
     <section id="faq" style="padding:2rem 0;border-top:1px solid rgba(255,255,255,0.1)">

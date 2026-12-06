@@ -51,6 +51,12 @@ jobs:
               "keyLocation": "https://punctual.video/a7f3c91d4b8e2056d1f48a9c3e7b6201.txt",
               "urlList": [
                 "https://punctual.video/",
+                "https://punctual.video/filmari-drona-arad/",
+                "https://punctual.video/filmari-drona-timisoara/",
+                "https://punctual.video/filmari-drona-oradea/",
+                "https://punctual.video/delimitare-terenuri-santiere/",
+                "https://punctual.video/productie-video-comerciala/",
+                "https://punctual.video/foto-video-evenimente-arad/",
                 "https://punctual.video/llms.txt",
                 "https://punctual.video/llms-full.txt"
               ]

@@ -25,5 +25,13 @@ PunctualVideo (operat prin S.C. Mezidin Logistics S.R.L., cu baza în Arad) real
 - Insta360 X5 (filmare 360° în 8K, reîncadrare liberă și cadre third-person)
 - GoPro Hero 10 Black (5.3K acțiune și monturi pe utilaje/vehicule)
 
+## Pagini dedicate pe orașe și servicii
+- [Filmări cu Drona 4K în Arad](https://punctual.video/filmari-drona-arad/): Servicii aeriene în municipiul și județul Arad, cu răspuns în aceeași zi.
+- [Filmări cu Drona 4K în Timișoara](https://punctual.video/filmari-drona-timisoara/): Deplasare ~45 min pe A1 pentru ansambluri rezidențiale, corporate și parcuri logistice.
+- [Filmări cu Drona 4K în Oradea și Bihor](https://punctual.video/filmari-drona-oradea/): Hale industriale, imobiliare, turism și monitorizare șantiere.
+- [Delimitări Terenuri și Monitorizare Șantiere](https://punctual.video/delimitare-terenuri-santiere/): Trasare grafică limite de proprietate (inclusiv terenuri de 405 ha) și urmărire lunară șantiere.
+- [Producție Video Comercială, Spoturi & 360° 8K](https://punctual.video/productie-video-comerciala/): Spoturi utilaje/companii cu DJI Mavic 3, DJI Ronin și Insta360 X5.
+- [Foto & Video Evenimente, Conferințe și Concerte](https://punctual.video/foto-video-evenimente-arad/): Acoperire live pentru TEDx, concerte și evenimente corporate.
+
 ## Documentație completă
 - [PunctualVideo — Ghid complet, portofoliu și întrebări frecvente](https://punctual.video/llms-full.txt): Toate cele 8 producții video, aria de acoperire cu timpi de deplasare și răspunsuri directe.

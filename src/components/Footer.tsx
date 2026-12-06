@@ -27,6 +27,31 @@ export function Footer() {
         </div>
       </div>
 
+      {/* Dedicated local & service landing pages for organic discovery */}
+      <nav
+        aria-label="Servicii și zone acoperite"
+        className="mx-auto mt-8 flex max-w-7xl flex-wrap gap-x-6 gap-y-2 px-5 text-xs text-dim sm:px-8"
+      >
+        <a href="/filmari-drona-arad/" className="transition-colors hover:text-ink">
+          Filmări Dronă Arad
+        </a>
+        <a href="/filmari-drona-timisoara/" className="transition-colors hover:text-ink">
+          Filmări Dronă Timișoara
+        </a>
+        <a href="/filmari-drona-oradea/" className="transition-colors hover:text-ink">
+          Filmări Dronă Oradea
+        </a>
+        <a href="/delimitare-terenuri-santiere/" className="transition-colors hover:text-ink">
+          Delimitări Terenuri &amp; Șantiere
+        </a>
+        <a href="/productie-video-comerciala/" className="transition-colors hover:text-ink">
+          Producție Video Comercială
+        </a>
+        <a href="/foto-video-evenimente-arad/" className="transition-colors hover:text-ink">
+          Foto-Video Evenimente
+        </a>
+      </nav>
+
       {/* Wordmark lives in its own padded block — it can never overlap the legal bar */}
       <FooterWordmark />
 
